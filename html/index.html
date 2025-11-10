@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarot del Caos - Portal Místico</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="stars" id="stars"></div>
+
+    <svg class="pentagram" viewBox="0 0 100 100">
+        <polygon points="50,5 61,35 95,35 67,57 78,87 50,65 22,87 33,57 5,35 39,35" 
+                 fill="none" stroke="#ff6b6b" stroke-width="2"/>
+        <circle cx="50" cy="50" r="45" fill="none" stroke="#ff6b6b" stroke-width="2"/>
+    </svg>
+
+    <div class="container">
+        <header>
+            <h1>🔮 TAROT DEL CAOS 🔮</h1>
+            <p class="subtitle">Donde el destino y el caos se entrelazan</p>
+        </header>
+
+        <div class="mystical-text">
+            <h2>El Poder del Caos</h2>
+            <p>El Tarot del Caos es un portal hacia las verdades ocultas del universo. En el caos encontramos orden, en la oscuridad encontramos luz. Cada carta es un espejo del alma, revelando secretos que yacen dormidos en lo profundo de tu ser.</p>
+        </div>
+
+        <!-- Sección de Horóscopo Diario -->
+        <div class="horoscope-section">
+            <h2 class="section-title">🌟 HORÓSCOPO DIARIO DEL CAOS 🌟</h2>
+            <div class="zodiac-selector">
+                <select id="zodiacSign" onchange="showHoroscope()">
+                    <option value="">Selecciona tu signo</option>
+                    <option value="aries">♈ Aries</option>
+                    <option value="tauro">♉ Tauro</option>
+                    <option value="geminis">♊ Géminis</option>
+                    <option value="cancer">♋ Cáncer</option>
+                    <option value="leo">♌ Leo</option>
+                    <option value="virgo">♍ Virgo</option>
+                    <option value="libra">♎ Libra</option>
+                    <option value="escorpio">♏ Escorpio</option>
+                    <option value="sagitario">♐ Sagitario</option>
+                    <option value="capricornio">♑ Capricornio</option>
+                    <option value="acuario">♒ Acuario</option>
+                    <option value="piscis">♓ Piscis</option>
+                </select>
+            </div>
+            <div id="horoscopeResult" class="horoscope-result"></div>
+        </div>
+
+        <div class="card-section">
+            <div class="card" onclick="revealCard(this)">
+                <div class="card-icon">🌙</div>
+                <h3>El Arcano Mayor</h3>
+                <p>Los misterios más profundos del tarot, guardados por siglos en las sombras del tiempo.</p>
+            </div>
+
+            <div class="card" onclick="revealCard(this)">
+                <div class="card-icon">⚡</div>
+                <h3>Energía del Caos</h3>
+                <p>El poder primordial que mueve el universo y transforma la realidad a su voluntad.</p>
+            </div>
+
+            <div class="card" onclick="revealCard(this)">
+                <div class="card-icon">🔥</div>
+                <h3>Llama Interior</h3>
+                <p>El fuego sagrado que arde en cada alma, guiando el camino hacia la verdad.</p>
+            </div>
+
+            <div class="card" onclick="revealCard(this)">
+                <div class="card-icon">💀</div>
+                <h3>Transformación</h3>
+                <p>La muerte del pasado es el nacimiento del futuro. Abraza el cambio.</p>
+            </div>
+
+            <div class="card" onclick="revealCard(this)">
+                <div class="card-icon">👁️</div>
+                <h3>Visión Oscura</h3>
+                <p>Ve más allá del velo de la realidad, descubre lo que otros temen mirar.</p>
+            </div>
+
+            <div class="card" onclick="revealCard(this)">
+                <div class="card-icon">🌟</div>
+                <h3>Destino Estelar</h3>
+                <p>Las estrellas escriben tu destino, pero solo tú puedes leerlo.</p>
+            </div>
+        </div>
+
+        <div class="button-container">
+            <button class="reading-btn" onclick="doReading()">✨ REALIZAR LECTURA ✨</button>
+        </div>
+
+        <div class="mystical-text">
+            <h2>Descubre Más Misterios</h2>
+            <p>Explora el mundo completo del tarot y descubre los secretos que el universo tiene preparados para ti.</p>
+        </div>
+
+        <div class="button-container">
+            <a href="https://tarotoo.com/es/" target="_blank" class="btn-primary">
+                🔮 PORTAL DE TAROTOO 🔮
+            </a>
+            <button class="btn-primary" onclick="showPrediction()">
+                ⭐ PREDICCIÓN DEL DÍA ⭐
+            </button>
+        </div>
+
+        <footer>
+            <p>© 2025 Tarot del Caos - Todos los secretos reservados</p>
+            <p style="margin-top: 10px; color: #ff8787;">El caos es solo el comienzo...</p>
+        </footer>
+    </div>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
